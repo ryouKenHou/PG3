@@ -10,6 +10,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		.editorconfig = .editorconfig
 	EndProjectSection
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PG3_04_01", "PG3_04_01\PG3_04_01\PG3_04_01.vcxproj", "{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -26,6 +28,14 @@ Global
 		{1408F9EA-C500-4214-B1F8-FC64C0F4AAF3}.Release|x64.Build.0 = Release|x64
 		{1408F9EA-C500-4214-B1F8-FC64C0F4AAF3}.Release|x86.ActiveCfg = Release|Win32
 		{1408F9EA-C500-4214-B1F8-FC64C0F4AAF3}.Release|x86.Build.0 = Release|Win32
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Debug|x64.ActiveCfg = Debug|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Debug|x64.Build.0 = Debug|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Debug|x86.ActiveCfg = Debug|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Debug|x86.Build.0 = Debug|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Release|x64.ActiveCfg = Release|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Release|x64.Build.0 = Release|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Release|x86.ActiveCfg = Release|x64
+		{B7C59493-2FCD-4EDB-970F-FE9E8B3BC436}.Release|x86.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
